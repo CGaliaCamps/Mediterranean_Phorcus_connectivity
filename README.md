@@ -1,0 +1,1 @@
+This repository contains the scripts and files necessary to replicate the manuscript: Oceanography and population genomics unravel low natural connectivity, ship-mediated long dispersal, and local adaptation in two Mediterranean syntopic topshell species

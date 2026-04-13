@@ -1,6 +1,6 @@
 #!/bin/bash
 
-PATH=/piec2/cgalia/Phorcus/2genotyping/bcftools/filtered/plink
+PATH=/MY/PATH/Phorcus/2genotyping/bcftools/filtered/plink
 
 cd $PATH
 

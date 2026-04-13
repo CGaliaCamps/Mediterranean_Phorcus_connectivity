@@ -1,10 +1,10 @@
 #!/bin/bash
 
-inpath=/piec2/cgalia/Phorcus/2genotyping/bcftools/filtered/
+inpath=/MY/PATH/Phorcus/2genotyping/bcftools/filtered/
 
 
 #Let's strt with Phorcus turbinatus
-outpath=/piec2/cgalia/Phorcus/3adaptation_FST/Pturbinatus/
+outpath=/MY/PATH/Phorcus/3adaptation_FST/Pturbinatus/
 
 #Calculate pi, tajima'sD and global FST
 vcftools --vcf $inpath/70_NoRare_OnlyChr_biallele_0.05maf_5DP_Phorcus_tur.recode.vcf --window-pi 10000 --out $outpath/pi_10000
@@ -57,7 +57,7 @@ for pop1 in *.txt_group;
 
 #Now, with Phorcus articulatus
 
-outpath=/piec2/cgalia/Phorcus/3adaptation_FST/Particulatus/
+outpath=/MY/PATH/Phorcus/3adaptation_FST/Particulatus/
 
 #Calculate pi, tajima'sD and global FST
 vcftools --vcf $inpath/70_NoRare_OnlyChr_biallele_0.05maf_5DP_Phorcus_art.recode.vcf --window-pi 10000 --out $outpath/pi_10000

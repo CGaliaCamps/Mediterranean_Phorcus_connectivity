@@ -1,6 +1,6 @@
 #!/bin/bash
 
-INPATH=/piec2/cgalia/Phorcus/2genotyping/bcftools
+INPATH=/MY/PATH/Phorcus/2genotyping/bcftools
 
 cd $INPATH
 

@@ -5,8 +5,8 @@ export PATH=/usr/lib/jvm/java-9-openjdk-amd64/bin/:$PATH
 export LD_LIBRARY_PATH=/usr/lib/jvm/java-9-openjdk-amd64/lib/:$LD_LIBRARY_PATH
 
 
-INPATH=/piec2/cgalia/Phorcus/0rawdata/demultiplex
-OUTPATH=/piec2/cgalia/Phorcus/1filtdata
+INPATH=/MY/PATH/Phorcus/0rawdata/demultiplex
+OUTPATH=/MY/PATH/Phorcus/1filtdata
 
 cd ${INPATH}
 

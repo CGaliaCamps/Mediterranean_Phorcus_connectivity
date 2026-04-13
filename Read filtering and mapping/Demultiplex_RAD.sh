@@ -1,6 +1,6 @@
 #!/bin/bash
 
-INPATH=/piec2/cgalia/Phorcus/0rawdata/
+INPATH=/MY/PATH/Phorcus/0rawdata/
 
 cd $INPATH
 

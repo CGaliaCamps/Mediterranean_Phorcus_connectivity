@@ -3,9 +3,9 @@
 
 #########################     FOR READS PROPERLY TRIMMED    ######################
 
-GENOME="/piec2/cgalia/Phorcus/Phorcus_Genome/GCA_921293015.1_xgPhoLine1.1_genomic.fna"
-READS="/piec2/cgalia/Phorcus/1filtdata"
-OUTPUT="/piec2/cgalia/Phorcus/2genotyping"
+GENOME="/MY/PATH/Phorcus/Phorcus_Genome/GCA_921293015.1_xgPhoLine1.1_genomic.fna"
+READS="/MY/PATH/Phorcus/1filtdata"
+OUTPUT="/MY/PATH/Phorcus/2genotyping"
 
 
 ###index your genome###

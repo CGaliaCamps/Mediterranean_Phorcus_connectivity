@@ -1,6 +1,5 @@
 #!/bin/bash
 
-# Soc en Xavi i poso aquest export PATH aviam si.
 export PATH=/usr/lib/jvm/java-9-openjdk-amd64/bin/:$PATH
 export LD_LIBRARY_PATH=/usr/lib/jvm/java-9-openjdk-amd64/lib/:$LD_LIBRARY_PATH
 

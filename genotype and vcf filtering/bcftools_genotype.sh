@@ -1,9 +1,9 @@
 #!/bin/bash
 
 
-INPATH="/piec2/cgalia/Phorcus/2genotyping"
-OUTPATH="/piec2/cgalia/Phorcus/2genotyping/bcftools"
-REF="/piec2/cgalia/Phorcus/Phorcus_Genome/GCA_921293015.1_xgPhoLine1.1_genomic.fna"
+INPATH="/MY/PATH/Phorcus/2genotyping"
+OUTPATH="/MY/PATH/Phorcus/2genotyping/bcftools"
+REF="/MY/PATH/Phorcus/Phorcus_Genome/GCA_921293015.1_xgPhoLine1.1_genomic.fna"
 CORES=20
 
 mkdir $OUTPATH
